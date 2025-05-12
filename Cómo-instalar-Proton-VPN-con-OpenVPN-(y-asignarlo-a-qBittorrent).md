@@ -1,4 +1,3 @@
-# Cómo instalar Proton VPN con OpenVPN (y asignarlo a qBittorrent)
 Si al intentar descargar torrents nos encontramos que el router de la Xunta de Galicia **bloquea** las conexiones P2P, podemos usar una VPN para evitar los bloqueos. En esta guía se explica desde cómo **crear una cuenta** de Proton VPN, hasta cómo asignar la conexión a qBittorrent para poder descargar torrents.
 ## Paso 1: Instalar OpenVPN
 Para poder conectarnos a la VPN necesitamos un programa que se encargue de ello. Este será OpenVPN, un daemon VPN [open source](https://github.com/OpenVPN/openvpn) y gratuito.
