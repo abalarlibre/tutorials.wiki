@@ -35,3 +35,13 @@ Una vez tengas eso listo, es hora de descargar el archivo de configuración. Ve 
 
 > [!IMPORTANT]  
 > El protocolo escogido **debe ser siempre TCP**. Esto permitirá que nos podamos conectar a la VPN desde algún puerto específico, como el 443 en este caso.
+
+Cuando llegues a donde pone *Seleccionar archivo de configuración y descargar*, baja en la lista para descargar el que quieras. La idea es que busques el que tenga la carga más baja posible, para que la conexión sea la mejor. Por ejemplo, en este caso la mejor opción sería `US-FREE#91`:
+
+![US-FREE#91 con 80% de carga](https://github.com/user-attachments/assets/9b8ad831-f05d-45f4-a9c1-03f221855bd1)
+
+Aunque puedes escoger de cualquier país, recomendamos que uses las de Estados Unidos.
+
+Una vez descargado, el archivo no está listo aún. Debemos editarlo para que solamente se conecte al puerto 443 y para que use las contraseñas que creamos antes.
+
+Abre el archivo que acabas de descargar y busca estas líneas. Suelen ser de la 38 a la 46.
