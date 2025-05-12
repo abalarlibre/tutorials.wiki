@@ -42,6 +42,8 @@ Cuando llegues a donde pone *Seleccionar archivo de configuración y descargar*,
 
 Aunque puedes escoger de cualquier país, recomendamos que uses las de Estados Unidos.
 
+## Paso 4: Modificar el archivo
+
 Una vez descargado, el archivo no está listo aún. Debemos editarlo para que solamente se conecte al puerto 443 y para que use las contraseñas que creamos antes.
 
 Abre el archivo que acabas de descargar y busca estas líneas. Suelen ser de la línea 38 a la 46.
@@ -54,8 +56,24 @@ Además, tenemos que añadir otra línea más para que coloque nuestro usuario y
 
     auth-user-pass /home/usuario/.openvpn-pass.txt
 
+## Paso 5: Encender la VPN
+
 Guarda el archivo. Ahora es cuando ejecutamos el comando para abrir finalmente la VPN:
 
     sudo openvpn tu-archivo-vpn.ovpn
 
 Después de esto, ya puedes ir a https://ipleak.net/ y comprobar que tu VPN ya está funcionando correctamente.
+
+## Paso 6: Mapearla a qBittorrent
+
+Para que qBittorrent use el tráfico de red de OpenVPN, tenemos que configurarlo de determinada manera.
+
+Abre qBittorrent y pulsa en el botón de configuración.
+
+![image](https://github.com/user-attachments/assets/77ae463a-5fdd-4132-84bf-20e59adf0616)
+
+En el menú de preferencias, ve a *Avanzado* y de ahí hasta *Interfaz de red*. Una vez ahí, selecciona *tun0* (también puede ser *tun1*, por ejemplo).
+
+![image](https://github.com/user-attachments/assets/9a6195c0-29fb-4e0e-b8a4-5bfba699d140)
+
+¡Y ya está! A partir de ahora qBittorrent usará la conexión de Proton OpenVPN.
